@@ -1,0 +1,15 @@
+# CALORIC NEEDS DATA
+Weight,0
+Height,0
+Age,0
+Gender,Man
+Activity Level,Sedentary (little/no exercise)
+# FOOD DIARY
+Aliment,Calories,Quantity
+"chicken pie",320,1.00
+"apple pie",150,1.00
+"salad",380,1.00
+"rom with milk(30g)",144,1.00
+"potatoe with chicken",126,5.00
+"vegetables soup(500g)",100,1.80
+"rulada(100g)",180,1.00

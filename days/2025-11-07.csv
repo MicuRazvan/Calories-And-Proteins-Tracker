@@ -1,0 +1,12 @@
+# CALORIC NEEDS DATA
+Weight,0
+Height,0
+Age,0
+Gender,Man
+Activity Level,Sedentary (little/no exercise)
+# FOOD DIARY
+Aliment,Calories,Quantity
+"turta",800,1.50
+"pizza",700,1.00
+"pudding",160,1.00
+"air",0,0.00

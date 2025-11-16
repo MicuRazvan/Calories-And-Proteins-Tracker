@@ -1,0 +1,15 @@
+# CALORIC NEEDS DATA
+Weight,0
+Height,0
+Age,0
+Gender,Man
+Activity Level,Sedentary (little/no exercise)
+# FOOD DIARY
+Aliment,Calories,Quantity
+"chec",200,1.00
+"chec(normal)",145,1.00
+"croissant",260,1.00
+"watermelon",35,17.00
+"vegetables soup(500g)",125,2.00
+"mackerel(macrou) 100g",200,4.50
+"tomato sauce(100g)",40,1.00

@@ -1,0 +1,15 @@
+# CALORIC NEEDS DATA
+Weight,0
+Height,0
+Age,0
+Gender,Man
+Activity Level,Sedentary (little/no exercise)
+# FOOD DIARY
+Aliment,Calories,Quantity
+"cheese bread",193,2.00
+"rom with milk(30g)",144,1.00
+"beer(750ml)",300,1.00
+"tiramisu",97,4.00
+"chicken with cheese(400g)",340,2.00
+"chicken crisp(100g)",246,3.00
+"pizza(home made)",1000,0.30

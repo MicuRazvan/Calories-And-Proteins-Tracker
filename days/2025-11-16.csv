@@ -1,0 +1,14 @@
+# CALORIC NEEDS DATA
+Weight,0
+Height,0
+Age,0
+Gender,Man
+Activity Level,Sedentary (little/no exercise)
+# FOOD DIARY
+Aliment,Calories,Proteins,Quantity
+"boiled egg (50g large)",70,6.0,4.00
+"cioco",36,0.3,2.00
+"mini croi",76,2.3,2.00
+"turta",560,29.0,2.00
+"proteic shake",114,25.0,1.00
+"proteic pudding",160,20.0,1.00
