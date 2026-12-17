@@ -1,16 +1,4 @@
-# Week 16 Project — Calories and Proteins Tracker / Calculator
-
-## Context
-
-I lost a bet with a friend and he challenged me that for the next 52 weeks, during weekends I need to create from scratch a new project.
-
-The rules are the following:
-
-*   Each Friday night, he will decide what project I need to do for the weekend.
-*   I am allowed to suggest and work on my own ideas if he agrees on them.
-*   Once the project is decided, he will tell me if I'm allowed to work Saturday and Sunday, or only Sunday.
-
-For this week, we decided to upgrade my week5 project and add proteins tracker to it, me being allowed to work on it only on Sunday.
+#Calories and Proteins Tracker / Calculator
 
 ## About the Project
 
